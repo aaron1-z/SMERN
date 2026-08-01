@@ -1,4 +1,4 @@
-# Saarthi Task Automation & Job Processing Platform
+# Task Automation & Job Processing Platform
 
 ## Tech Stack
 - Frontend: React.js + TypeScript + Redux Toolkit + React Query + Vite
